@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Merdeka Digital 1945</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="progress" id="progress"></div>
+
+<header class="navbar">
+  <a href="#beranda" class="brand"><span class="brand-mark">17</span><span>Merdeka<span class="brand-red">Digital</span></span></a>
+  <button class="menu-btn" id="menuBtn" aria-label="Menu">☰</button>
+  <nav id="nav">
+    <a href="#pendudukan">Pendudukan Jepang</a>
+    <a href="#kebijakan">Kebijakan</a>
+    <a href="#organisasi">Organisasi</a>
+    <a href="#perlawanan">Perlawanan</a>
+    <a href="#proklamasi">Proklamasi</a>
+    <a href="#quiz">Quiz</a>
+    <a href="#kelompok">Kelompok</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero" id="beranda">
+    <div class="hero-bg"></div>
+    <div class="reveal">
+      <div class="eyebrow"><span></span>SEJARAH INDONESIA • 1942–1945</div>
+      <h1>Merdeka<br><em>Digital</em> 1945</h1>
+      <p>Menelusuri perjalanan Indonesia dari masa pendudukan Jepang, kebijakan dan organisasi, perlawanan rakyat, hingga lahirnya Proklamasi Kemerdekaan.</p>
+      <div class="hero-actions">
+        <a href="#pendudukan" class="btn primary">Mulai Menjelajah →</a>
+        <a href="#quiz" class="btn">Uji Pengetahuan</a>
+      </div>
+      <div class="stats">
+        <div><strong>1942</strong><span>Awal pendudukan Jepang</span></div>
+        <div><strong>1945</strong><span>Proklamasi Kemerdekaan</span></div>
+        <div><strong>17.08</strong><span>Hari bersejarah</span></div>
+      </div>
+    </div>
+    <div class="hero-card reveal">
+      <img src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Indonesia_declaration_of_independence_17_August_1945.jpg" alt="Dokumentasi Proklamasi Kemerdekaan 17 Agustus 1945">
+      <div class="card-badge"><strong>17</strong><span>AGUSTUS<br>1945</span></div>
+      <div class="card-caption"><span>ARSIP SEJARAH</span><strong>Proklamasi Kemerdekaan</strong><small>Pegangsaan Timur 56 • Jakarta</small></div>
+    </div>
+    <a href="#pendudukan" class="scroll-hint">↓ Scroll untuk menjelajah</a>
+  </section>
+
+  <section class="section" id="pendudukan">
+    <div class="section-label">01 / KONTEKS</div>
+    <div class="section-heading reveal">
+      <h2>Pendudukan Jepang</h2>
+      <p>Jepang menduduki Indonesia pada 1942 setelah mengalahkan pemerintahan Hindia Belanda. Wilayah dibagi tiga pemerintahan militer: Sumatra oleh Tentara ke-25 (Bukittinggi), Jawa-Madura oleh Tentara ke-16 (Jakarta), serta Kalimantan hingga Papua oleh Angkatan Laut (Makassar). Masa pendudukan berlangsung hingga Jepang menyerah kepada Sekutu pada Agustus 1945.</p>
+    </div>
+    <div class="timeline reveal" id="timeline">
+      <button class="time-card active" data-year="1942"><span>1942</span><div class="dot"></div><h3>Jepang datang</h3><p>Pemerintahan Hindia Belanda runtuh dan Jepang mengambil alih wilayah Indonesia.</p></button>
+      <button class="time-card" data-year="1943"><span>1943</span><div class="dot"></div><h3>Mobilisasi rakyat</h3><p>Berbagai organisasi dibentuk untuk menggerakkan dan mengendalikan masyarakat.</p></button>
+      <button class="time-card" data-year="1944"><span>1944</span><div class="dot"></div><h3>Janji kemerdekaan</h3><p>Jepang mulai memberi ruang politik lebih besar ketika situasi perang memburuk.</p></button>
+      <button class="time-card" data-year="1945"><span>1945</span><div class="dot"></div><h3>Proklamasi</h3><p>Indonesia memproklamasikan kemerdekaan pada 17 Agustus 1945.</p></button>
+    </div>
+    <div class="fact-panel reveal">
+      <div class="fact-icon">✦</div>
+      <div><small>FAKTA — <span id="factYear">1942</span></small><p id="factText">Pendudukan Jepang dimulai pada 1942 setelah Belanda menyerah kepada Jepang. Pemerintahan pendudukan kemudian mengambil alih berbagai bidang kehidupan.</p></div>
+    </div>
+  </section>
+
+  <section class="section dark" id="kebijakan">
+    <div class="section-label">02 / KEBIJAKAN</div>
+    <div class="section-heading reveal">
+      <h2>Kebijakan Jepang</h2>
+      <p>Beberapa kebijakan bertujuan mendukung kepentingan perang Jepang dan mengendalikan kehidupan masyarakat.</p>
+    </div>
+    <div class="policy-grid reveal" id="policyGrid"></div>
+  </section>
+
+  <section class="section" id="organisasi">
+    <div class="section-label">03 / ORGANISASI</div>
+    <div class="section-heading reveal">
+      <h2>Organisasi Bentukan Jepang</h2>
+      <p>Organisasi menjadi sarana mobilisasi rakyat. Sebagian tokoh Indonesia juga memanfaatkannya untuk membangun pengalaman berorganisasi.</p>
+    </div>
+    <div class="org-tabs reveal" id="orgTabs"></div>
+    <div class="org-display reveal">
+      <div class="org-symbol" id="orgSymbol">P</div>
+      <div><span class="tag">ORGANISASI</span><h3 id="orgTitle">PUTERA</h3><p id="orgText"></p></div>
+    </div>
+  </section>
+
+  <section class="section resistance" id="perlawanan">
+    <div class="section-label">04 / PERLAWANAN</div>
+    <div class="section-heading reveal">
+      <h2>Perlawanan terhadap Jepang</h2>
+      <p>Penindasan dan kebijakan pendudukan memunculkan berbagai bentuk perlawanan di sejumlah daerah.</p>
+    </div>
+    <div class="resistance-list reveal" id="resistanceList"></div>
+  </section>
+
+  <section class="section proclamation" id="proklamasi">
+    <div class="section-label">05 / 17 AGUSTUS 1945</div>
+    <div class="proclaim-grid">
+      <div class="reveal">
+        <h2>Proklamasi &<br><em>Respons Masyarakat</em></h2>
+        <p>Proklamasi dibacakan pada 17 Agustus 1945 di Pegangsaan Timur 56, Jakarta, hasil dari rangkaian peristiwa yang berlangsung cepat dalam hitungan jam.</p>
+        <div class="steps">
+          <div><b>01</b><span>14 Agt — Jepang menyerah kepada Sekutu</span></div>
+          <div><b>02</b><span>16 Agt — Peristiwa Rengasdengklok</span></div>
+          <div><b>03</b><span>Dini hari — Perumusan teks di rumah Laksamana Maeda</span></div>
+          <div><b>04</b><span>Naskah diketik oleh Sayuti Melik</span></div>
+          <div><b>05</b><span>10.00 WIB — Proklamasi dibacakan Soekarno-Hatta</span></div>
+          <div><b>06</b><span>Bendera jahitan Fatmawati dikibarkan</span></div>
+        </div>
+      </div>
+      <div class="proclamation-card reveal">
+        <div class="proclamation-photo"><img src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Indonesia_declaration_of_independence_17_August_1945.jpg" alt="Proklamasi Kemerdekaan Indonesia"></div>
+        <div class="proclamation-info">
+          <span>17 • 08 • 1945</span>
+          <strong>PROKLAMASI</strong>
+          <button id="showProclamation">Lihat Ringkasan →</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section quiz-section" id="quiz">
+    <div class="section-label">06 / INTERAKTIF</div>
+    <div class="quiz-head reveal">
+      <div><h2>Quiz Sejarah</h2><p>Uji pemahamanmu. Bisa pakai keyboard: tombol 1–4.</p></div>
+      <div class="score"><span id="score">0</span>/<span id="total">5</span></div>
+    </div>
+    <div class="quiz-box reveal" id="quizBox"></div>
+  </section>
+
+  <section class="section kelompok" id="kelompok">
+    <div class="section-label">TIM PENYUSUN</div>
+    <div class="section-heading reveal">
+      <h2>Kelompok Penyusun</h2>
+      <p>Klik nama untuk mengganti dengan nama aslimu langsung di browser. Untuk perubahan permanen, edit array <code>KELOMPOK</code> di script.js.</p>
+    </div>
+    <div class="kelompok-grid reveal" id="kelompokGrid"></div>
+  </section>
+</main>
+
+<footer>
+  <div class="footer-brand">Merdeka<span>Digital</span></div>
+  <p>Media pembelajaran sejarah Indonesia • 1942—1945</p>
+  <a href="#beranda">Kembali ke atas ↑</a>
+</footer>
+
+<div class="modal" id="modal">
+  <div class="modal-card">
+    <button class="modal-close" id="modalClose">×</button>
+    <span class="tag">RINGKASAN</span>
+    <h2 id="modalTitle"></h2>
+    <p id="modalBody"></p>
+  </div>
+</div>
+
+<div class="toast" id="toast">Jawaban benar!</div>
+
+<script src="script.js"></script>
+</body>
+</html>
